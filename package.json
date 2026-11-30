@@ -17,5 +17,11 @@
   "bugs": {
     "url": "https://github.com/tothgergogithub/webshop_api_TG/issues"
   },
-  "homepage": "https://github.com/tothgergogithub/webshop_api_TG#readme"
+  "homepage": "https://github.com/tothgergogithub/webshop_api_TG#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.0",
+    "sequelize": "^6.37.8"
+  }
 }
