@@ -1,1 +1,1 @@
-# webshop_api_TG
+1. réteg: projekt váza: src, seed-data, könyvtárak létrehozása csomagok letöltése, git ignore
