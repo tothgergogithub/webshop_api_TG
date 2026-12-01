@@ -1,0 +1,12 @@
+[
+    { "name": "Laptop 15 hüvelykes", "price": 249990, "stock": 12, "category": "Elektronika", "description": "Irodai laptop, 8 GB RAM" },
+    { "name": "Vezeték nélküli egér", "price": 7990, "stock": 50, "category": "Elektronika", "description": "Ergonomikus, USB vevővel" },
+    { "name": "Bluetooth fülhallgató", "price": 14990, "stock": 30, "category": "Elektronika", "description": "Zajszűrős fülhallgató" },
+    { "name": "Mechanikus billentyűzet", "price": 24990, "stock": 20, "category": "Elektronika", "description": "Magyar kiosztás" },
+    { "name": "Kávéfőző", "price": 19990, "stock": 15, "category": "Háztartás", "description": "Filteres kávéfőző" },
+    { "name": "Turmixgép", "price": 12990, "stock": 18, "category": "Háztartás", "description": "600 W-os turmixgép" },
+    { "name": "Porszívó", "price": 39990, "stock": 8, "category": "Háztartás", "description": "Porzsák nélküli" },
+    { "name": "Futócipő", "price": 21990, "stock": 25, "category": "Sport", "description": "Könnyű, kényelmes futócipő" },
+    { "name": "Jógamatrac", "price": 6990, "stock": 40, "category": "Sport", "description": "Csúszásmentes, 6 mm" },
+    { "name": "Kulacs 750 ml", "price": 2990, "stock": 100, "category": "Sport", "description": "Rozsdamentes acél" }
+]

@@ -1,0 +1,5 @@
+[
+    { "name": "Admin Aladar", "email": "admin@turr.hu", "password": "admin123", "role": "admin" },
+    { "name": "Kiss Peter", "email": "peter@turr.hu", "password": "asd123", "role": "user" },
+    { "name": "Nagy Anna", "email": "anna@turr.hu", "password": "asd456", "role": "user" }
+]

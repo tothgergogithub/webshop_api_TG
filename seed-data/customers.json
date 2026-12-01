@@ -1,0 +1,10 @@
+[
+    { "name": "Szabó István", "email": "szabo.istvan@example.com", "phone": "+36301111111", "city": "Budapest", "address": "Fő utca 1." },
+    { "name": "Tóth Katalin", "email": "toth.katalin@example.com", "phone": "+36302222222", "city": "Debrecen", "address": "Piac utca 5." },
+    { "name": "Horváth Gábor", "email": "horvath.gabor@example.com", "phone": "+36303333333", "city": "Szeged", "address": "Kossuth tér 3." },
+    { "name": "Varga Éva", "email": "varga.eva@example.com", "phone": "+36304444444", "city": "Pécs", "address": "Rákóczi út 12." },
+    { "name": "Molnár Zoltán", "email": "molnar.zoltan@example.com", "phone": "+36305555555", "city": "Győr", "address": "Szent István út 8." },
+    { "name": "Németh Réka", "email": "nemeth.reka@example.com", "phone": "+36306666666", "city": "Miskolc", "address": "Széchenyi utca 20." },
+    { "name": "Farkas László", "email": "farkas.laszlo@example.com", "phone": "+36307777777", "city": "Kecskemét", "address": "Petőfi utca 7." },
+    { "name": "Balogh Nóra", "email": "balogh.nora@example.com", "phone": "+36308888888", "city": "Baja", "address": "Deák utca 4." }
+]
