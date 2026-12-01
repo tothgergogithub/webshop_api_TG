@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
+"scripts": {
     "db:seed": "node src/scripts/seed.js"
-  },
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tothgergogithub/webshop_api_TG.git"
